@@ -1,4 +1,3 @@
-# Using non-packaged version of native libplctag library
 
 ## Default Behavior
 libplctag.NativeImport provides low-level (raw) access to the [native libplctag library](https://github.com/libplctag/libplctag) (which is written in C).
